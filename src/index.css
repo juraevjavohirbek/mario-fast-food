@@ -1,0 +1,53 @@
+:root {
+  color-scheme: light;
+  --page-background: #fff7dd;
+  --navbar-background: #fffdf5;
+  --text-color: #131d37;
+  --border-color: #e4d7b6;
+  --accent-color: #bc142c;
+  --button-background: #c91831;
+  --button-hover: #a30c22;
+  --control-hover: #fff1bd;
+  --mario-blue: #184cd5;
+  --mario-yellow: #ffcf39;
+  --mario-green: #78e572;
+  --display-font: "Arial Black", "Segoe UI Black", system-ui, sans-serif;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --page-background: #101528;
+  --navbar-background: #171f39;
+  --text-color: #fff8e9;
+  --border-color: #39456a;
+  --accent-color: #ffcf39;
+  --control-hover: #26345b;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: var(--page-background);
+  color: var(--text-color);
+  font-family: system-ui, sans-serif;
+}
+
+.product-prices {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.4rem 0.85rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.product-original-price {
+  font-size: 0.9rem;
+}
+
+.product-promotion-price {
+  color: var(--price-color, var(--accent-color));
+  font-size: 1.3rem;
+}

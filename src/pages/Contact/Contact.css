@@ -1,0 +1,51 @@
+.contact-page {
+  max-width: 46rem;
+}
+
+.contact-details {
+  margin-top: 1rem;
+  padding: clamp(0.85rem, 3vw, 1.5rem);
+  border: 1px solid var(--border-color);
+  border-radius: 0.75rem;
+  background-color: var(--navbar-background);
+}
+
+.contact-details-title {
+  margin: 0 0 0.65rem;
+  font-size: 1.15rem;
+}
+
+.contact-facts {
+  display: grid;
+  gap: 0.55rem;
+  margin: 0;
+}
+
+.contact-fact {
+  display: grid;
+  gap: 0.15rem;
+  padding: 0.55rem 0;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.contact-fact dt {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-weight: 750;
+}
+
+.contact-icon {
+  flex: none;
+  color: var(--accent-color);
+}
+
+.contact-fact dd {
+  margin: 0;
+  padding-inline-start: calc(20px + 0.6rem);
+}
+
+.contact-link {
+  color: var(--accent-color);
+  overflow-wrap: anywhere;
+}

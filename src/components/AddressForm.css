@@ -1,0 +1,218 @@
+.address-form,
+.customer-field {
+  display: grid;
+  gap: 0.65rem;
+}
+
+.customer-field {
+  min-width: 0;
+  gap: 0.3rem;
+}
+
+.customer-field-label {
+  font-size: 0.85rem;
+  font-weight: 750;
+}
+
+.customer-input {
+  width: 100%;
+  min-width: 0;
+  min-height: 2.6rem;
+  padding: 0.55rem 0.65rem;
+  border: 1px solid var(--border-color);
+  border-radius: 0.5rem;
+  background-color: var(--page-background);
+  color: var(--text-color);
+  font: inherit;
+}
+
+.customer-form-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.customer-primary-button,
+.customer-secondary-button {
+  min-height: 2.75rem;
+  padding: 0.45rem 0.75rem;
+  border: 1px solid var(--border-color);
+  border-radius: 0.5rem;
+  background-color: var(--navbar-background);
+  color: var(--text-color);
+  font: inherit;
+  font-weight: 750;
+  cursor: pointer;
+}
+
+.customer-primary-button {
+  border-color: var(--button-background);
+  background-color: var(--button-background);
+  color: #fff;
+}
+
+.customer-primary-button:hover {
+  background-color: var(--button-hover);
+}
+
+.customer-secondary-button:hover {
+  background-color: var(--control-hover);
+}
+
+.customer-primary-button:disabled,
+.customer-secondary-button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+body:has(.address-dialog[open]) {
+  overflow: hidden;
+}
+
+.address-dialog {
+  width: min(100% - 1.5rem, 27rem);
+  max-height: calc(100dvh - 1.5rem);
+  padding: clamp(0.9rem, 4vw, 1.4rem);
+  border: 1px solid var(--border-color);
+  border-radius: 0.85rem;
+  background-color: var(--navbar-background);
+  color: var(--text-color);
+  overscroll-behavior: contain;
+}
+
+.address-dialog::backdrop {
+  background: rgb(10 17 33 / 60%);
+}
+
+.delivery-map-dialog {
+  width: min(100% - 1.5rem, 42rem);
+}
+
+.address-input-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: end;
+  gap: 0.55rem;
+}
+
+.address-map-icon-button {
+  display: grid;
+  width: 2.75rem;
+  min-height: 2.75rem;
+  padding: 0.25rem;
+  place-items: center;
+  border: 1px solid var(--border-color);
+  border-radius: 0.5rem;
+  background-color: var(--page-background);
+  cursor: pointer;
+}
+
+.address-map-icon-button:hover {
+  background-color: var(--control-hover);
+}
+
+.address-dialog-title {
+  margin: 0 0 0.9rem;
+  font-size: 1.2rem;
+}
+
+.address-form-error {
+  margin: 0;
+  color: var(--accent-color);
+}
+
+.address-map-dialog-content,
+.address-map-picker {
+  display: grid;
+  gap: 0.5rem;
+  min-width: 0;
+}
+
+.address-map-modes {
+  display: inline-flex;
+  justify-self: start;
+  padding: 0.2rem;
+  border: 1px solid var(--border-color);
+  border-radius: 0.55rem;
+  background-color: var(--page-background);
+}
+
+.address-map-mode {
+  min-height: 2.75rem;
+  padding: 0.35rem 0.85rem;
+  border: 0;
+  border-radius: 0.4rem;
+  background: transparent;
+  color: var(--text-color);
+  font: inherit;
+  font-size: 0.85rem;
+  font-weight: 750;
+  cursor: pointer;
+}
+
+.address-map-mode:hover,
+.address-map-mode[aria-pressed="true"] {
+  background-color: var(--control-hover);
+}
+
+.address-map-mode[aria-pressed="true"] {
+  color: var(--accent-color);
+}
+
+.address-map {
+  height: clamp(11rem, 42dvh, 22rem);
+  overflow: hidden;
+  isolation: isolate;
+  border: 1px solid var(--border-color);
+  border-radius: 0.55rem;
+  background-color: var(--control-hover);
+  cursor: crosshair;
+}
+
+.address-map-pin {
+  filter: drop-shadow(0 2px 3px #0006);
+}
+
+.delivery-map-actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.65rem;
+}
+
+.delivery-map-actions > :only-child {
+  grid-column: 1 / -1;
+}
+
+.address-map-note {
+  margin: 0;
+  font-size: 0.85rem;
+}
+
+@media (max-width: 540px) {
+  .address-dialog {
+    width: calc(100% - 1rem);
+    max-height: calc(100dvh - 1rem);
+    padding: 0.9rem;
+  }
+
+  .address-map {
+    height: clamp(10rem, 39dvh, 20rem);
+  }
+
+  .address-map.leaflet-container .leaflet-control-zoom a {
+    width: 2.75rem;
+    height: 2.75rem;
+    line-height: 2.75rem;
+  }
+
+  .address-map .leaflet-control-attribution {
+    max-width: calc(100% - 1rem);
+    font-size: 0.66rem;
+  }
+}
+
+@media (max-height: 480px) and (orientation: landscape) {
+  .delivery-map-dialog .address-map {
+    height: clamp(7rem, 37dvh, 11rem);
+  }
+}

@@ -1,0 +1,88 @@
+.profile-page {
+  width: min(100% - 2rem, 27rem);
+  margin: clamp(2rem, 7vw, 5rem) auto;
+}
+
+.profile-card {
+  display: grid;
+  gap: 1.15rem;
+  padding: clamp(1.1rem, 5vw, 2rem);
+  border: 1px solid var(--border-color);
+  border-radius: 0.85rem;
+  background-color: var(--navbar-background);
+}
+
+.profile-title {
+  margin: 0;
+  font-family: var(--display-font);
+  font-size: clamp(1.5rem, 5vw, 2.1rem);
+  text-align: center;
+}
+
+.profile-title:focus {
+  outline: none;
+}
+
+.profile-fields {
+  display: grid;
+  gap: 0.85rem;
+}
+
+.profile-code-inputs {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 3rem));
+  justify-content: center;
+  gap: clamp(0.35rem, 2vw, 0.65rem);
+}
+
+.profile-code-digit {
+  min-height: 3rem;
+  padding-inline: 0.2rem;
+  font-size: 1.25rem;
+  font-weight: 750;
+  text-align: center;
+}
+
+.profile-code-actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.6rem;
+}
+
+.profile-note,
+.profile-error,
+.profile-details,
+.profile-details dd {
+  margin: 0;
+}
+
+.profile-note,
+.profile-error {
+  font-size: 0.875rem;
+}
+
+.profile-error {
+  color: var(--accent-color);
+}
+
+.profile-details {
+  display: grid;
+  gap: 0.4rem;
+}
+
+.profile-details dt {
+  font-weight: 750;
+}
+
+.profile-switch {
+  justify-self: center;
+  padding: 0.35rem;
+  color: var(--button-background);
+  font-weight: 750;
+  text-align: center;
+  text-underline-offset: 0.2em;
+}
+
+[data-theme="dark"] .profile-switch {
+  color: #ff7b89;
+}

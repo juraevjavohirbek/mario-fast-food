@@ -1,0 +1,92 @@
+.order-delivery {
+  display: grid;
+  gap: 0.65rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--border-color);
+}
+
+.delivery-heading {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.delivery-icon {
+  display: grid;
+  flex: none;
+  width: 2.45rem;
+  height: 2.45rem;
+  place-items: center;
+  border-radius: 0.55rem;
+  background-color: var(--mario-yellow);
+  color: #17285a;
+}
+
+.order-delivery-title {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 800;
+}
+
+.delivery-estimate {
+  margin: 0.1rem 0 0;
+  font-size: 0.83rem;
+}
+
+.delivery-addresses {
+  display: grid;
+  min-width: 0;
+  gap: 0.4rem;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.delivery-addresses-label {
+  margin-bottom: 0.35rem;
+  font-size: 0.8rem;
+  font-weight: 750;
+}
+
+.delivery-address {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: start;
+  gap: 0.55rem;
+  padding: 0.55rem;
+  border: 1px solid var(--border-color);
+  border-radius: 0.5rem;
+  cursor: pointer;
+}
+
+.delivery-address:has(:checked) {
+  border-color: var(--mario-blue);
+  background-color: var(--control-hover);
+}
+
+.delivery-address-radio {
+  margin: 0.2em 0 0;
+  accent-color: var(--mario-blue);
+}
+
+.delivery-address-details {
+  display: grid;
+  gap: 0.15rem;
+  font-size: 0.85rem;
+  overflow-wrap: anywhere;
+}
+
+.delivery-address-phone {
+  font-size: 0.8rem;
+}
+
+.delivery-add-address {
+  justify-self: start;
+}
+
+.delivery-map-link {
+  justify-self: start;
+  color: var(--accent-color);
+  font-size: 0.85rem;
+  font-weight: 750;
+}

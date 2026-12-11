@@ -1,0 +1,134 @@
+body:has(.order-modal[open]) {
+  overflow: hidden;
+}
+
+.order-modal {
+  width: min(100% - 1.5rem, 34rem);
+  max-height: calc(100dvh - 1.5rem);
+  padding: 0;
+  border: 1px solid var(--border-color);
+  border-radius: 1rem;
+  background: var(--navbar-background);
+  color: var(--text-color);
+  overscroll-behavior: contain;
+}
+
+.order-modal::backdrop {
+  background: rgb(10 17 33 / 68%);
+}
+
+.order-modal-content {
+  display: grid;
+  gap: 0.8rem;
+  padding: clamp(0.85rem, 3vw, 1.4rem);
+}
+
+.order-modal-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.order-product-title {
+  margin: 0;
+  font-family: var(--display-font);
+  font-size: clamp(1.3rem, 4vw, 1.7rem);
+}
+
+.order-close-button {
+  flex: 0 0 2.6rem;
+  height: 2.6rem;
+  border: 1px solid var(--border-color);
+  border-radius: 0.5rem;
+  background-color: var(--page-background);
+  color: var(--text-color);
+  font: inherit;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+.order-product-photo {
+  justify-self: center;
+  width: min(100%, 19rem);
+  border-radius: 0.75rem;
+}
+
+.order-section-title {
+  margin: 0 0 0.35rem;
+  font-size: 0.95rem;
+  font-weight: 800;
+}
+
+.order-ingredients-description {
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.45;
+}
+
+.order-portions {
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.order-portion-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.4rem;
+}
+
+.order-portion-choice {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  gap: 0.2rem 0.3rem;
+  padding: 0.45rem;
+  border: 1px solid var(--border-color);
+  border-radius: 0.5rem;
+  font-size: 0.8rem;
+  cursor: pointer;
+}
+
+.order-portion-choice:has(:checked) {
+  border-color: var(--mario-blue);
+  background-color: var(--control-hover);
+}
+
+.order-portion-radio {
+  margin: 0;
+  accent-color: var(--mario-blue);
+}
+
+.order-portion-value {
+  grid-column: 1 / -1;
+  color: var(--accent-color);
+}
+
+.order-add-button {
+  width: 100%;
+}
+
+.order-modal :focus-visible {
+  outline: 2px solid var(--accent-color);
+  outline-offset: 2px;
+}
+
+@media (max-width: 540px) {
+  .order-modal {
+    width: calc(100% - 1rem);
+    max-height: calc(100dvh - 1rem);
+  }
+
+  .order-portion-choice {
+    min-height: 2.75rem;
+    overflow-wrap: anywhere;
+  }
+}
+
+@media (max-height: 480px) and (orientation: landscape) {
+  .order-product-photo {
+    width: min(100%, 12rem);
+  }
+}
